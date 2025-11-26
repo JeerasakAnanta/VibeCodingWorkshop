@@ -1,0 +1,49 @@
+Act as a Senior Full Stack Developer. I want to build a Thai Restaurant Reservation System.
+
+Tech Stack:
+
+Framework: Next.js 14+ (App Router)
+
+Database: PostgreSQL
+
+ORM: Prisma
+
+Styling: Tailwind CSS (Modern, Clean, Thai aesthetic theme)
+
+State Management: React Hooks / Server Actions
+
+Core Features:
+
+Public User View:
+
+Landing page showing popular Thai dishes.
+
+"Menu" page: List dishes (Image, Name, Price, Description).
+
+"Book a Table" form: Inputs for Name, Phone, Date/Time, Guest Count.
+
+Admin Panel (Protected Route):
+
+Simple Login (Hardcoded credentials or NextAuth).
+
+Menu Management: CRUD (Create, Read, Update, Delete) for menu items.
+
+Queue/Reservation Management: View list of bookings, change status (Pending -> Confirmed -> Completed/Cancelled).
+
+Database Schema (Prisma):
+
+MenuItem: id, name, description, price, category, imageUrl, isAvailable.
+
+Booking: id, customerName, phone, date, guests, status (enum: PENDING, CONFIRMED, COMPLETED, CANCELLED).
+
+Admin: username, password (hashed).
+
+Instructions:
+
+Generate the project structure.
+
+Provide the schema.prisma file.
+
+Create Server Actions for booking and admin management.
+
+Design the UI to look appetizing and professional.
